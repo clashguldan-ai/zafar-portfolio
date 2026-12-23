@@ -1,5 +1,4 @@
-// 1) U Firebase konzoli kreiraj projekat i Web aplikaciju.
-// 2) Kopiraj firebaseConfig iz Project settings i zamijeni vrijednosti ispod.
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.0/firebase-app.js";
 import {
   getAuth,
