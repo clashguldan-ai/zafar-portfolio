@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zafar Berkovac — lični portfolio i projekti.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Zafar Berkovac | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Početna stranica"><span class="brand-mark">Z</span><span>ZAFAR<span class="brand-dot">.</span></span></a>
+    <div class="topbar-right">
+      <span class="availability"><span class="status-dot"></span> Dostupan za projekte</span>
+      <a class="nav-link" href="#about">O meni</a>
+      <a class="nav-link" href="#access">Projekti</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> LIČNI PORTFOLIO · 2026</div>
+        <h1>Ideje pretvaram<br>u <span class="gradient-text">digitalna iskustva.</span></h1>
+        <p class="hero-description">Zdravo, ja sam Zafar — učenik IT smjera i zaljubljenik u tehnologiju, dizajn i razvoj web aplikacija.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#access">Pogledaj projekte <span>↗</span></a>
+          <a class="button button-quiet" href="#about">Upoznaj me <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>HTML · CSS · JavaScript</span><span class="meta-separator">/</span><span>Sarajevo, BiH</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Dekorativni grafički prikaz">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="visual-core"><span class="core-bracket">&lt;</span><span class="core-z">Z</span><span class="core-bracket">/&gt;</span></div>
+        <div class="float-card float-card-top"><span class="mini-icon">✳</span><span>Creative<br>development</span></div>
+        <div class="float-card float-card-bottom"><span class="code-dot"></span><span>Building something<br>meaningful<span class="typing-cursor">_</span></span></div>
+        <div class="visual-caption">FIG. 01 — CREATIVE MINDSET</div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-kicker">01 / UKRATKO O MENI</div>
+      <div class="about-grid">
+        <h2>Znatiželja je<br>moj <span class="gradient-text">pokretač.</span></h2>
+        <div class="about-copy">
+          <p>Trenutno pohađam Treću gimnaziju u Sarajevu, IT smjer. Zanima me kako nastaju digitalni proizvodi — od prve ideje i izgleda interfejsa do funkcionalnog koda.</p>
+          <p>Volim učiti kroz praktične projekte, istraživati nove tehnologije i pretvarati probleme u jednostavna rješenja.</p>
+          <div class="skill-list"><span>Web development</span><span>UI / UX</span><span>JavaScript</span><span>Problem solving</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="access-section" id="access">
+      <div class="section-kicker">02 / MOJ RAD</div>
+      <div class="access-heading">
+        <div><h2>Projekti <span class="gradient-text">iza kulisa.</span></h2><p class="section-subtitle">Odabrani radovi dostupni su nakon prijave.</p></div>
+        <div class="lock-label"><span>⌑</span> PRIVATE AREA</div>
+      </div>
+
+      <div class="auth-panel" id="auth-panel">
+        <div class="auth-icon">⌑</div>
+        <div class="auth-text"><h3>Pristupi zaštićenom portfoliju</h3><p>Prijavi se Google računom kako bi pregledao projekte i detalje mog rada.</p></div>
+        <button class="button button-primary google-button" id="google-btn" type="button"><span class="google-g">G</span> Prijavi se putem Googlea <span>↗</span></button>
+        <p class="auth-error" id="auth-error" role="alert"></p>
+      </div>
+
+      <div class="dashboard hidden" id="private-content">
+        <div class="user-bar">
+          <div class="user-details"><img id="user-avatar" src="" alt="Profilna fotografija"><div><span class="user-greeting">PRIJAVLJENI KORISNIK</span><strong id="user-name">Korisnik</strong><small id="user-email"></small></div></div>
+          <button class="button button-outline" id="logout-btn" type="button">Odjavi se <span>↗</span></button>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">Z</span><span>ZAFAR<span class="brand-dot">.</span></span></a><span>Izrađeno s fokusom na detalje.</span><span>© 2026 Zafar Berkovac</span></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
